@@ -42,3 +42,5 @@ next-env.d.ts
 
 # local preview screenshots / tooling
 /.preview
+
+.vercel
