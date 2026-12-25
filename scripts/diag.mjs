@@ -1,0 +1,10 @@
+import { chromium } from "playwright";
+const b = await chromium.launch();
+const p = await b.newPage({ viewport: { width: 1440, height: 900 } });
+await p.goto("http://localhost:3210/", { waitUntil: "load" });
+await p.evaluate(async () => { for (let y=0; y<document.body.scrollHeight; y+=600) { window.scrollTo(0,y); await new Promise(r=>setTimeout(r,150)); } });
+await p.waitForTimeout(1200);
+const res = await p.evaluate(() => Array.from(document.querySelectorAll(".reveal")).map(el => ({ vis: el.classList.contains("is-visible"), op: getComputedStyle(el).opacity, top: Math.round(el.getBoundingClientRect().top + window.scrollY), h: Math.round(el.getBoundingClientRect().height) })).filter(x => !x.vis || x.op !== "1"));
+console.log("invisible:", JSON.stringify(res.slice(0,10)), "count", res.length);
+console.log("scrollHeight:", await p.evaluate(() => document.body.scrollHeight), "total reveals", await p.locator(".reveal").count());
+await b.close();

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1200px; height:630px; overflow:hidden; background:#0a1c2b; color:#f7f4ee; font-family: Georgia, 'Times New Roman', serif; position:relative; }
+  .grid { position:absolute; inset:0; background-image: linear-gradient(to right, rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,.05) 1px, transparent 1px); background-size: 72px 72px; }
+  .glow { position:absolute; right:-160px; top:-220px; width:680px; height:680px; background: radial-gradient(closest-side, rgba(200,107,63,.55), rgba(200,107,63,0)); }
+  .glow2 { position:absolute; left:-200px; bottom:-260px; width:520px; height:520px; background: radial-gradient(closest-side, rgba(29,65,91,.9), rgba(29,65,91,0)); }
+  .frame { position:absolute; inset:0; padding:64px 72px; display:flex; flex-direction:column; justify-content:space-between; }
+  .brand { display:flex; align-items:center; gap:16px; }
+  .brand .name { font-size:34px; letter-spacing:-0.5px; }
+  .brand .sub { font-family: Arial, Helvetica, sans-serif; font-size:11px; letter-spacing:5px; text-transform:uppercase; color:rgba(247,244,238,.6); margin-top:4px; }
+  .eyebrow { font-family: Arial, Helvetica, sans-serif; font-size:14px; letter-spacing:4px; text-transform:uppercase; color:#e6ab8c; display:flex; align-items:center; gap:14px; }
+  .eyebrow::before { content:""; width:34px; height:1px; background:#e6ab8c; }
+  h1 { font-size:82px; line-height:1.0; letter-spacing:-1.5px; font-weight:400; max-width:960px; margin-top:22px; }
+  h1 em { color:#e6ab8c; }
+  .bottom { display:flex; justify-content:space-between; align-items:flex-end; font-family: Arial, Helvetica, sans-serif; }
+  .bottom .tag { font-size:19px; color:rgba(247,244,238,.65); max-width:560px; line-height:1.5; }
+  .bottom .url { font-size:17px; letter-spacing:1.5px; color:#e6ab8c; }
+  .bar { position:absolute; left:0; bottom:0; height:8px; width:100%; background: linear-gradient(to right, #a9502a, #c86b3f 40%, rgba(200,107,63,0) 100%); }
+</style>
+</head>
+<body>
+  <div class="grid"></div><div class="glow"></div><div class="glow2"></div>
+  <div class="frame">
+    <div class="brand">
+      <svg viewBox="0 0 36 36" width="52" height="52"><rect x="1" y="1" width="34" height="34" rx="3" fill="#f7f4ee"/><path d="M11 26V10.5l14 15V10.5" fill="none" stroke="#0a1c2b" stroke-width="2.4" stroke-linecap="square"/><circle cx="25" cy="10.5" r="1.9" fill="#c86b3f"/></svg>
+      <div><div class="name">Northline</div><div class="sub">Advisory</div></div>
+    </div>
+    <div>
+      <div class="eyebrow">Strategy · Operations · Digital</div>
+      <h1>Clarity for the <em>decisions</em> that move your business.</h1>
+    </div>
+    <div class="bottom">
+      <div class="tag">Independent advisory for mid-market leaders. Senior people, measurable outcomes, and advice built to be handed over.</div>
+      <div class="url">NORTHLINEADVISORY.COM</div>
+    </div>
+  </div>
+  <div class="bar"></div>
+</body>
+</html>
